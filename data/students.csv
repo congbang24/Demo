@@ -1,0 +1,3 @@
+id,studentCode,fullName,gender,birthday,phone,email,address,gpa
+1,SV001,Nguyen Van A,MALE,2004-05-20,0912345678,a@gmail.com,Ha Noi,8.5
+2,SV002,cong bang,MALE,2004-12-12,0977069023,conadwad@gmail.com,thai nguyen,3.36
